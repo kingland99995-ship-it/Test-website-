@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bright Business</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #172033;
+      background: #f7f9fc;
+    }
+    header {
+      background: #14213d;
+      color: white;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .logo { font-size: 24px; font-weight: bold; }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 15px;
+    }
+    .hero {
+      padding: 90px 7%;
+      background: linear-gradient(135deg, #e8f0ff, #ffffff);
+      text-align: center;
+    }
+    .hero h1 { font-size: clamp(38px, 7vw, 64px); margin-bottom: 18px; }
+    .hero p { max-width: 650px; margin: auto; color: #536078; font-size: 18px; }
+    .button {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 13px 24px;
+      background: #2563eb;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section { padding: 65px 7%; max-width: 1100px; margin: auto; }
+    .title { text-align: center; margin-bottom: 35px; }
+    .title h2 { font-size: 32px; margin-bottom: 8px; }
+    .title p { color: #657087; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .card {
+      background: white;
+      padding: 28px;
+      border-radius: 14px;
+      box-shadow: 0 8px 25px rgba(20, 33, 61, 0.08);
+    }
+    .card h3 { margin: 12px 0; }
+    .icon { font-size: 34px; }
+    .about {
+      background: white;
+      max-width: none;
+    }
+    .about-inner { max-width: 1100px; margin: auto; }
+    .contact {
+      text-align: center;
+      background: #14213d;
+      color: white;
+      max-width: none;
+    }
+    .contact p { margin-top: 10px; color: #dbe4f5; }
+    footer {
+      background: #0d1729;
+      color: #b9c4d8;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+    @media (max-width: 750px) {
+      header { flex-direction: column; gap: 10px; }
+      nav a { margin: 0 7px; }
+      .cards { grid-template-columns: 1fr; }
+      section { padding: 45px 6%; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Bright Business</div>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Grow Your Business With Confidence</h1>
+  <p>
+    We help businesses turn great ideas into real results through
+    reliable services, creative solutions, and friendly support.
+  </p>
+  <a class="button" href="#contact">Get Started</a>
+</div>
+
+<section id="services">
+  <div class="title">
+    <h2>Our Services</h2>
+    <p>Simple solutions designed to help your business grow.</p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="icon">💡</div>
+      <h3>Business Ideas</h3>
+      <p>Practical ideas and strategies to help your business move forward.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📈</div>
+      <h3>Growth Support</h3>
+      <p>Build a stronger online presence and reach more customers.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🤝</div>
+      <h3>Customer Support</h3>
+      <p>Friendly and dependable support for you and your customers.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="about">
+  <div class="about-inner">
+    <div class="title">
+      <h2>About Us</h2>
+      <p>
+        Bright Business is focused on helping people and organizations
+        build useful, modern, and successful businesses.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Let's Work Together</h2>
+  <p>Have a question or want to work with us?</p>
+  <a class="button" href="mailto:your@email.com">Contact Us</a>
+</section>
+
+<footer>
+  © 2026 Bright Business. All rights reserved.
+</footer>
+
+</body>
+</html>
